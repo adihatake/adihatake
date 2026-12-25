@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="mailto:adrian.balajadia@ucalgary.ca"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/adihatake"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/adrian-balajadia"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/adihatake/adihatake/blob/main/AdrianBalajadia_CV.pdf"><img src="https://img.shields.io/badge/Resume-4CAF50?style=flat-square&logo=adobeacrobatreader&logoColor=white"/></a>
 </p>
 
@@ -69,14 +69,6 @@
 | **BiggerBird** | Content-aware sparse attention model improving transformer throughput by 15–17% on text classification | PyTorch, HuggingFace |
 | **Retinal Imaging RAG** | Retrieval-guided diagnostic pipeline for retinal disease; 89% F1 over 17k+ OCT images | ResNet-50, FAISS, Python |
 
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=adihatake&theme=tokyonight&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adihatake&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
-</p>
 
 ---
 
