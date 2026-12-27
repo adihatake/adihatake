@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Adrian 👋</h1>
+<h1 align="center">Hi, I am Adrian!</h1>
 
 <p align="center">
   <b>Biomedical Engineering @ University of Calgary &nbsp;·&nbsp; Applied AI, Agentic AI & Machine Learning</b><br/>
@@ -15,12 +15,27 @@
 
 ### About Me
 
-- 🔬 **NSERC-USRA Researcher** at the Boursalie Digital Health AI Lab — building transformer models to predict chemotherapy-related cardiac dysfunction from 200k+ patient EHR records
-- 🤖 Interested in **Deep Learning**, **Agentic AI**, **Computational Medicine**, **Medical AI**, **Transformer Models**
-- 🏫 BSc Biomedical Engineering @ UofC
-- 🌱 Currently exploring **Applied Deep Learning and LLMs models in Oncology**, **IoT Rehabilitation Monitoring**, **Medical LLMs**, **Weight-Space Programming**
+- **NSERC-USRA Researcher** at the Boursalie Digital Health AI Lab — building transformer models to predict chemotherapy-related cardiac dysfunction from 200k+ patient EHR records
+- Interested in **Deep Learning**, **Agentic AI**, **Computational Medicine**, **Medical AI**, **Transformer Models**
+- BSc Biomedical Engineering @ UofC
+- Currently exploring **Applied Deep Learning and LLMs models in Oncology**, **IoT Rehabilitation Monitoring**, **Medical LLMs**, **Weight-Space Programming**
 
 ---
+
+
+### Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **Cardiotoxicity Prediction** | NSERC-USRA: transformer pipeline predicting chemotherapy-related cardiac dysfunction from patient EHRs using GPU-accelerated training with HPC clusters | PyTorch, SLURM, XAI|
+| **KneeSync** | IoT knee-sensor system streaming IMU data to a live physiotherapy dashboard; 90% activity classification accuracy | ESP32, FastAPI, GCP, Firestore |
+| **DementiaCare Coach** | Multi-agent RAG platform for dementia caregiver support with real-time coaching and safety flagging | React, FastAPI, Gemini, Google ADK, MCP, ChromaDB |
+| **BiggerBird** | Content-aware sparse attention model improving transformer throughput by 15–17% on text classification | PyTorch, HuggingFace |
+| **Retinal Imaging RAG** | Retrieval-guided diagnostic pipeline for retinal disease; 89% F1 over 17k+ OCT images | ResNet-50, FAISS, Python |
+
+
+---
+
 
 ### Tech Stack
 
@@ -59,19 +74,6 @@
 
 ---
 
-### Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **Cardiotoxicity Prediction** | NSERC-USRA: transformer pipeline predicting chemotherapy-related cardiac dysfunction from patient EHRs using GPU-accelerated training with HPC clusters | PyTorch, SLURM, XAI|
-| **KneeSync** | IoT knee-sensor system streaming IMU data to a live physiotherapy dashboard; 90% activity classification accuracy | ESP32, FastAPI, GCP, Firestore |
-| **DementiaCare Coach** | Multi-agent RAG platform for dementia caregiver support with real-time coaching and safety flagging | React, FastAPI, Gemini, Google ADK, MCP, ChromaDB |
-| **BiggerBird** | Content-aware sparse attention model improving transformer throughput by 15–17% on text classification | PyTorch, HuggingFace |
-| **Retinal Imaging RAG** | Retrieval-guided diagnostic pipeline for retinal disease; 89% F1 over 17k+ OCT images | ResNet-50, FAISS, Python |
-
-
----
-
 <p align="center">
-  <i>Open to research collaborations and internship opportunities in AI/ML and digital health.</i>
+  <i>Open to research collaborations and internship opportunities in AI/ML and digital health!</i>
 </p>
