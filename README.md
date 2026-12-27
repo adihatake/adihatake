@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I am Adrian!</h1>
+<h1 align="center">Hi, I'm Adrian!</h1>
 
 <p align="center">
   <b>Biomedical Engineering @ University of Calgary &nbsp;·&nbsp; Applied AI, Agentic AI & Machine Learning</b><br/>
